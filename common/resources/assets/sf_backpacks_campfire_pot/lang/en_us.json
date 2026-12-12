@@ -1,0 +1,6 @@
+{
+  "item.sf_backpacks_campfire_pot.campfire_pot_upgrade": "Campfire Pot Upgrade",
+  "item.sf_backpacks_campfire_pot.campfire_pot_upgrade.tooltip": "Cobblemon's campfire pot inside your backpack. Cooks while you carry it.",
+  "gui.sf_backpacks_campfire_pot.tab": "Pot",
+  "gui.sf_backpacks_campfire_pot.tab.tooltip": "Campfire Pot"
+}

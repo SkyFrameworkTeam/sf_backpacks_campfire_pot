@@ -1,0 +1,6 @@
+{
+  "item.sf_backpacks_campfire_pot.campfire_pot_upgrade": "Mejora de olla de campamento",
+  "item.sf_backpacks_campfire_pot.campfire_pot_upgrade.tooltip": "La olla de campamento de Cobblemon dentro de la mochila. Cocina mientras la llevas.",
+  "gui.sf_backpacks_campfire_pot.tab": "Olla",
+  "gui.sf_backpacks_campfire_pot.tab.tooltip": "Olla de campamento"
+}
