@@ -1,0 +1,20 @@
+{
+  "mod_id": "sf_backpacks_campfire_pot",
+  "name": "Sophisticated Backpacks: Campfire Pot",
+  "package": "com.skyframework.backpackscampfirepot",
+  "main_class": "CampfirePotFabric",
+  "client_class": "CampfirePotFabricClient",
+  "description": "Mejora para Sophisticated Backpacks: la olla de campamento de Cobblemon dentro de la mochila (Poké Puffs, zumos, Poké Snacks...).",
+  "mixins": false,
+  "fabric": {
+    "libs": ["Cobblemon-fabric-1.7.3+1.21.1.jar", "sophisticatedcore-1.21.1-1.2.9.21.168.jar", "sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar", "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"],
+    "nested": true,
+    "access_widener": true,
+    "depends": {"cobblemon": ">=1.7.0", "sophisticatedbackpacks": ">=1.21.1-3.23.4", "sophisticatedcore": ">=1.21.1-1.2.9"}
+  },
+  "neoforge": {
+    "libs": ["Cobblemon-neoforge-1.7.3+1.21.1.jar", "sophisticatedcore-1.21.1-1.5.16.2422.jar", "sophisticatedbackpacks-1.21.1-3.26.14.2222.jar"],
+    "runtime": ["kotlinforforge-5.12.0-all.jar"],
+    "depends": [["cobblemon", "[1.7.0,)", "required"], ["sophisticatedbackpacks", "[3.26.0,)", "required"], ["sophisticatedcore", "[1.5.15,)", "required"]]
+  }
+}
