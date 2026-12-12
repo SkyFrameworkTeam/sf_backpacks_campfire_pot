@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sf_backpacks_campfire_pot:item/campfire_pot_upgrade"
+  }
+}
