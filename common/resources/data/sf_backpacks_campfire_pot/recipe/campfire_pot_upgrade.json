@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "IUI",
+    " C "
+  ],
+  "key": {
+    "P": {
+      "tag": "cobblemon:campfire_pots"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "U": {
+      "item": "sophisticatedbackpacks:upgrade_base"
+    },
+    "C": {
+      "item": "minecraft:campfire"
+    }
+  },
+  "result": {
+    "id": "sf_backpacks_campfire_pot:campfire_pot_upgrade",
+    "count": 1
+  }
+}
